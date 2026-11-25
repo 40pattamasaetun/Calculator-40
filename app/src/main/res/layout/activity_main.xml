@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#54C7ED"
+    android:background="#7AC9F4"
     android:padding="16dp"
     android:id="@+id/main"
     >
@@ -52,14 +52,16 @@
          android:layout_height="match_parent"
          android:layout_weight="1"
          android:text="DEL"
-         android:layout_margin="4dp"/>
+         android:layout_margin="4dp"
+         android:backgroundTint="#B7AC50D3"/>
      <Button
          android:id="@+id/btnMod"
          android:layout_width="0dp"
          android:layout_height="match_parent"
          android:layout_weight="1"
          android:text="%"
-         android:layout_margin="4dp" />
+         android:layout_margin="4dp"
+         android:backgroundTint="#9D4BCE"/>
 
      <Button
          android:id="@+id/btnDiv"
@@ -68,7 +70,7 @@
          android:layout_weight="1"
          android:text="÷"
          android:layout_margin="4dp"
-         android:backgroundTint="#546EF0"/>
+         android:backgroundTint="#B978E9"/>
 
  </LinearLayout>
         <!--เเถวที่ 2-->
@@ -93,14 +95,16 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="8"
-                android:layout_margin="4dp"/>
+                android:layout_margin="4dp"
+                android:backgroundTint="#B7AC50D3"/>
             <Button
                 android:id="@+id/btn9"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="9"
-                android:layout_margin="4dp"/>
+                android:layout_margin="4dp"
+                android:backgroundTint="#9D4BCE"/>
             <Button
                 android:id="@+id/btnMULT"
                 android:layout_width="0dp"
@@ -108,7 +112,7 @@
                 android:layout_weight="1"
                 android:text="x"
                 android:layout_margin="4dp"
-                android:backgroundTint="#546EF0"/>
+                android:backgroundTint="#B978E9"/>
 
         </LinearLayout>
         <!--เเถวที่ 3-->
@@ -133,14 +137,16 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="5"
-                android:layout_margin="4dp"/>
+                android:layout_margin="4dp"
+                android:backgroundTint="#B7AC50D3"/>
             <Button
                 android:id="@+id/btn6"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="6"
-                android:layout_margin="4dp"/>
+                android:layout_margin="4dp"
+                android:backgroundTint="#9D4BCE"/>
             <Button
                 android:id="@+id/btndel"
                 android:layout_width="0dp"
@@ -148,7 +154,7 @@
                 android:layout_weight="1"
                 android:text="-"
                 android:layout_margin="4dp"
-                android:backgroundTint="#546EF0"/>
+                android:backgroundTint="#B978E9"/>
 
         </LinearLayout>
 
@@ -174,14 +180,16 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="2"
-                android:layout_margin="4dp"/>
+                android:layout_margin="4dp"
+                android:backgroundTint="#B7AC50D3"/>
             <Button
                 android:id="@+id/btn3"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="3"
-                android:layout_margin="4dp"/>
+                android:layout_margin="4dp"
+                android:backgroundTint="#9D4BCE"/>
             <Button
                 android:id="@+id/btnAdd"
                 android:layout_width="0dp"
@@ -189,7 +197,7 @@
                 android:layout_weight="1"
                 android:text="+"
                 android:layout_margin="4dp"
-                android:backgroundTint="#546EF0"/>
+                android:backgroundTint="#B978E9"/>
 
         </LinearLayout>
         <!--เเถวที่ 5-->
@@ -214,14 +222,16 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="0"
-                android:layout_margin="4dp"/>
+                android:layout_margin="4dp"
+                android:backgroundTint="#B7AC50D3"/>
             <Button
                 android:id="@+id/btnjud"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:text="."
-                android:layout_margin="4dp"/>
+                android:layout_margin="4dp"
+                android:backgroundTint="#9D4BCE"/>
             <Button
                 android:id="@+id/btnPM"
                 android:layout_width="0dp"
@@ -229,7 +239,7 @@
                 android:layout_weight="1"
                 android:text="="
                 android:layout_margin="4dp"
-                android:backgroundTint="#546EF0"/>
+                android:backgroundTint="#B978E9"/>
 
         </LinearLayout>
 
